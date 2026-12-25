@@ -1,0 +1,305 @@
+{
+ "books": [
+  {
+   "file": "eb63e862342f1e01.pdf",
+   "title": "Ekodissta",
+   "group": "New Data for app",
+   "bytes": 1811442,
+   "sha1": "eb63e862342f1e0186d90b48134c103839bbc69b"
+  },
+  {
+   "file": "08dc462f4d0b716c.pdf",
+   "title": "GarudPuran",
+   "group": "New Data for app",
+   "bytes": 2710497,
+   "sha1": "08dc462f4d0b716c2cbb7932cc6c1a543aa72593"
+  },
+  {
+   "file": "bb4c575e498f018b.pdf",
+   "title": "Tarpan",
+   "group": "New Data for app",
+   "bytes": 1983661,
+   "sha1": "bb4c575e498f018bca2988ec38a2e071b6a39a47"
+  },
+  {
+   "file": "fdcdfa569f605616.pdf",
+   "title": "Vivek Chudamani",
+   "group": "New Data for app",
+   "bytes": 5047684,
+   "sha1": "fdcdfa569f605616b18f82d43981be5de55e3994"
+  },
+  {
+   "file": "fdaccd7f1730f803.pdf",
+   "title": "aayurved sar darpan",
+   "group": "New Data for app",
+   "bytes": 7187906,
+   "sha1": "fdaccd7f1730f8038b20c8d231f6945dceca8ae8"
+  },
+  {
+   "file": "42dd3aa8de44ca49.pdf",
+   "title": "adhyatma ramayan",
+   "group": "New Data for app",
+   "bytes": 1649827,
+   "sha1": "42dd3aa8de44ca49251a250f6d15104ebd2a94ea"
+  },
+  {
+   "file": "15f23ab8e2d4bd40.pdf",
+   "title": "agneesthapana old",
+   "group": "New Data for app",
+   "bytes": 13308487,
+   "sha1": "15f23ab8e2d4bd40f5de94556604d21660cca389"
+  },
+  {
+   "file": "a6cb7a74ee96c314.pdf",
+   "title": "antya karma shraddha prakash-hindi",
+   "group": "New Data for app",
+   "bytes": 5307350,
+   "sha1": "a6cb7a74ee96c31425f0963d5c27a834affc5227"
+  },
+  {
+   "file": "6b0e1fa5cceba5e4.pdf",
+   "title": "chandra pooja(purnima)",
+   "group": "New Data for app",
+   "bytes": 105977,
+   "sha1": "6b0e1fa5cceba5e4c18ccaa49fc543e7dbe3dc14"
+  },
+  {
+   "file": "2ac3d5eae95e2006.pdf",
+   "title": "gita-gitapress",
+   "group": "New Data for app",
+   "bytes": 534267,
+   "sha1": "2ac3d5eae95e2006dc8655e991394caefa43c635"
+  },
+  {
+   "file": "32a83d1f897d7956.pdf",
+   "title": "gotra1",
+   "group": "New Data for app",
+   "bytes": 7144959,
+   "sha1": "32a83d1f897d79566f8f0b205f7effa0b8f201f0"
+  },
+  {
+   "file": "fee1084ae1ca4b4b.pdf",
+   "title": "hanuman chalisa",
+   "group": "New Data for app",
+   "bytes": 1313374,
+   "sha1": "fee1084ae1ca4b4b17a0f1085dd9748c71c87cb0"
+  },
+  {
+   "file": "9eb11bc7174adb9c.pdf",
+   "title": "haris chandra katha",
+   "group": "New Data for app",
+   "bytes": 2847310,
+   "sha1": "9eb11bc7174adb9c078aa7641dd15cd9825da067"
+  },
+  {
+   "file": "f1b94c37861a0572.pdf",
+   "title": "haritalika pooja",
+   "group": "New Data for app",
+   "bytes": 1049888,
+   "sha1": "f1b94c37861a0572819629442a8ccfd1ba257e6c"
+  },
+  {
+   "file": "5ae05002b07cafc5.pdf",
+   "title": "janmotsab pooja",
+   "group": "New Data for app",
+   "bytes": 591236,
+   "sha1": "5ae05002b07cafc5969ef411c8fb516e17b04f7a"
+  },
+  {
+   "file": "f09a7d17cfd72887.pdf",
+   "title": "jutho",
+   "group": "New Data for app",
+   "bytes": 1840597,
+   "sha1": "f09a7d17cfd728877045838057ffced7c6b0af1b"
+  },
+  {
+   "file": "366304eb4782d3b5.pdf",
+   "title": "kaalsarpa",
+   "group": "New Data for app",
+   "bytes": 6750775,
+   "sha1": "366304eb4782d3b59b9c14905c83963a8c0f4711"
+  },
+  {
+   "file": "0b7efd63a3736c2f.pdf",
+   "title": "karmakanda pradip",
+   "group": "New Data for app",
+   "bytes": 8121102,
+   "sha1": "0b7efd63a3736c2f77f19cd70d80d685b7c8a1f3"
+  },
+  {
+   "file": "b7d31c662fe46e2c.pdf",
+   "title": "karmakanda-bhaskar",
+   "group": "New Data for app",
+   "bytes": 1097690,
+   "sha1": "b7d31c662fe46e2c406d3ae9c01b12d7a156ee03"
+  },
+  {
+   "file": "1aa46f395d7851fe.pdf",
+   "title": "kulpuja",
+   "group": "New Data for app",
+   "bytes": 3652443,
+   "sha1": "1aa46f395d7851fe30c778f05bcf5cd60c9b7f86"
+  },
+  {
+   "file": "11bdccfa72771c39.pdf",
+   "title": "lakhbatti",
+   "group": "New Data for app",
+   "bytes": 3577601,
+   "sha1": "11bdccfa72771c3972f4fd79f57c9c0a151963f0"
+  },
+  {
+   "file": "9035d7b969917c51.pdf",
+   "title": "madhyamsodasidhraddha",
+   "group": "New Data for app",
+   "bytes": 2545269,
+   "sha1": "9035d7b969917c5191cffb1386a778506523586b"
+  },
+  {
+   "file": "d8f20e0f5c6df68d.pdf",
+   "title": "manu smriti",
+   "group": "New Data for app",
+   "bytes": 2483450,
+   "sha1": "d8f20e0f5c6df68d26c34f46c51fa8435c81e706"
+  },
+  {
+   "file": "a8a0c76feeeebfa6.pdf",
+   "title": "nepalirudri",
+   "group": "New Data for app",
+   "bytes": 11062011,
+   "sha1": "a8a0c76feeeebfa65cbd54d720f652f9f43a37ad"
+  },
+  {
+   "file": "e80e79029c2090db.pdf",
+   "title": "nepalithargotra",
+   "group": "New Data for app",
+   "bytes": 509619,
+   "sha1": "e80e79029c2090db51c65d7bf708fcb0b6cf0014"
+  },
+  {
+   "file": "c9857484de1a35a9.pdf",
+   "title": "nitya karma",
+   "group": "New Data for app",
+   "bytes": 3718712,
+   "sha1": "c9857484de1a35a9962a6ebee72683505272e751"
+  },
+  {
+   "file": "1e89f5711fd403e5.pdf",
+   "title": "prados brata katha",
+   "group": "New Data for app",
+   "bytes": 1349170,
+   "sha1": "1e89f5711fd403e5b7b276e7358d20163c8362ca"
+  },
+  {
+   "file": "588219e0ebc112ab.pdf",
+   "title": "pujapath paddati",
+   "group": "New Data for app",
+   "bytes": 6055410,
+   "sha1": "588219e0ebc112ab684b4f3f2d876426e7022087"
+  },
+  {
+   "file": "653f043c3a4e9988.pdf",
+   "title": "ramcharitamanas",
+   "group": "New Data for app",
+   "bytes": 4178560,
+   "sha1": "653f043c3a4e9988e572141fd6a45a408799d2f0"
+  },
+  {
+   "file": "f84d67ed5ff21d98.pdf",
+   "title": "ratnawali",
+   "group": "New Data for app",
+   "bytes": 3868948,
+   "sha1": "f84d67ed5ff21d986c4dc411230f5948ff7c4828"
+  },
+  {
+   "file": "c1088b758832d45e.pdf",
+   "title": "risipanchamibratakatha",
+   "group": "New Data for app",
+   "bytes": 4028977,
+   "sha1": "c1088b758832d45e4f855aee65fda80201763bd5"
+  },
+  {
+   "file": "40719b65005a8110.pdf",
+   "title": "rudri-11",
+   "group": "New Data for app",
+   "bytes": 1045947,
+   "sha1": "40719b65005a811079f292e4af06f7e3bd075e64"
+  },
+  {
+   "file": "b33c3492fef63c70.pdf",
+   "title": "samagri",
+   "group": "New Data for app",
+   "bytes": 3929346,
+   "sha1": "b33c3492fef63c7006ba8e4ae04c91c9a2e0e926"
+  },
+  {
+   "file": "107350e50548c6e9.pdf",
+   "title": "santoshimata",
+   "group": "New Data for app",
+   "bytes": 954508,
+   "sha1": "107350e50548c6e9a18b9fdeaeb6edd7d7946214"
+  },
+  {
+   "file": "304fb3ee0cdf39cf.pdf",
+   "title": "satyanarayankathanepali",
+   "group": "New Data for app",
+   "bytes": 5519412,
+   "sha1": "304fb3ee0cdf39cff410b0a6f75520bb68c10ab4"
+  },
+  {
+   "file": "0e4c082b41c44040.pdf",
+   "title": "shivabisek",
+   "group": "New Data for app",
+   "bytes": 1383270,
+   "sha1": "0e4c082b41c44040c8733ff67c45e5a1e8213166"
+  },
+  {
+   "file": "d439915d582d5913.pdf",
+   "title": "shrawan sombar pooja",
+   "group": "New Data for app",
+   "bytes": 2511788,
+   "sha1": "d439915d582d5913bc0f5b1aae7839f55e077749"
+  },
+  {
+   "file": "9f58eeafe8ee655f.pdf",
+   "title": "sombare ausi katha",
+   "group": "New Data for app",
+   "bytes": 2610568,
+   "sha1": "9f58eeafe8ee655fd66bfe093348530137f4d453"
+  },
+  {
+   "file": "edd9b7e3c58f4464.pdf",
+   "title": "stotra mala",
+   "group": "New Data for app",
+   "bytes": 1041275,
+   "sha1": "edd9b7e3c58f4464044d8892b249fec4355cfcd2"
+  },
+  {
+   "file": "73d6da70fbf64ca9.pdf",
+   "title": "stuti",
+   "group": "New Data for app",
+   "bytes": 1625131,
+   "sha1": "73d6da70fbf64ca97f1b8d37da0df7aff0f22910"
+  },
+  {
+   "file": "b735c871a1058fd5.pdf",
+   "title": "swasthanikatha 2",
+   "group": "New Data for app",
+   "bytes": 552136,
+   "sha1": "b735c871a1058fd572abf0d295d2b2860cdd52d5"
+  },
+  {
+   "file": "00e63333c61b2133.pdf",
+   "title": "vishnu puran",
+   "group": "New Data for app",
+   "bytes": 7844886,
+   "sha1": "00e63333c61b21331c7c866d381acd47cba972b0"
+  },
+  {
+   "file": "44c750012ba2b721.pdf",
+   "title": "vivaha",
+   "group": "New Data for app",
+   "bytes": 2330468,
+   "sha1": "44c750012ba2b721206becd354e40eeaabb0b041"
+  }
+ ]
+}
