@@ -1,0 +1,130 @@
+{
+ "books": [
+  {
+   "file": "31a1abd159cc5f6a.pdf",
+   "title": "Panchanga 2074",
+   "group": "2074",
+   "bytes": 12452069,
+   "sha1": "31a1abd159cc5f6aec066d4e16d3c5080c6a4f50"
+  },
+  {
+   "file": "99c6182a546e8edd.pdf",
+   "title": "Panchanga 2075",
+   "group": "2075",
+   "bytes": 43897574,
+   "sha1": "99c6182a546e8eddc3458eaa6854de0e177ab9f1"
+  },
+  {
+   "file": "f84d22dcf7c35ae9.pdf",
+   "title": "Panchanga 2076",
+   "group": "2076",
+   "bytes": 48536583,
+   "sha1": "f84d22dcf7c35ae92e26bec5da5af0d657a31f02"
+  },
+  {
+   "file": "d390aedcd97207de.pdf",
+   "title": "Panchanga 2077",
+   "group": "2077",
+   "bytes": 77915162,
+   "sha1": "d390aedcd97207dedce3e43205014be74bf60266"
+  },
+  {
+   "file": "07f836448dfd3140.pdf",
+   "title": "Panchanga 2078",
+   "group": "2078",
+   "bytes": 74921163,
+   "sha1": "07f836448dfd3140f7bed39c8666a3b98eb46424"
+  },
+  {
+   "file": "bb9ae09113a49589.pdf",
+   "title": "Panchanga 2079",
+   "group": "2079",
+   "bytes": 67661757,
+   "sha1": "bb9ae09113a495895b73f714799264b60591447c"
+  },
+  {
+   "file": "a6c605d60ad8bd90.pdf",
+   "title": "Panchanga 2080",
+   "group": "2080",
+   "bytes": 28908455,
+   "sha1": "a6c605d60ad8bd902d167cf48b4497e9a55eb876"
+  },
+  {
+   "file": "bc160627a121eb9b.pdf",
+   "title": "Panchanga 2081",
+   "group": "2081",
+   "bytes": 37983128,
+   "sha1": "bc160627a121eb9b4caac5bf3b5a523cdfe7ea66"
+  },
+  {
+   "file": "9798ee8968159430.pdf",
+   "title": "Himal Panchanga 2082",
+   "group": "2082",
+   "bytes": 39207999,
+   "sha1": "9798ee89681594308a3f09a9cd04d61fc8816e8d"
+  },
+  {
+   "file": "4608a9a390120689.pdf",
+   "title": "Surya Panchanga 2082",
+   "group": "2082",
+   "bytes": 85261177,
+   "sha1": "4608a9a39012068982b14dea76011a33cfdfc3c1"
+  },
+  {
+   "file": "b1900502e2b5a3c2.pdf",
+   "title": "Toyanath Panchanga 2082",
+   "group": "2082",
+   "bytes": 39462003,
+   "sha1": "b1900502e2b5a3c2f7e1dd2b773157c95cd4eea2"
+  },
+  {
+   "file": "2f25057bfd78cdaf.pdf",
+   "title": "Aryabarta Panchanga 2083",
+   "group": "2083",
+   "bytes": 21861841,
+   "sha1": "2f25057bfd78cdaf14c415089de949eb5b871a3a"
+  },
+  {
+   "file": "0cc2e7e7ad2c5313.pdf",
+   "title": "Gaurishankar 2083",
+   "group": "2083",
+   "bytes": 55856035,
+   "sha1": "0cc2e7e7ad2c5313084c64c7a602883473a21ef7"
+  },
+  {
+   "file": "bf85283fba29f332.pdf",
+   "title": "Himal Panchanga 2083",
+   "group": "2083",
+   "bytes": 81527491,
+   "sha1": "bf85283fba29f332c599fde0b6b4b7bdbfc23fb0"
+  },
+  {
+   "file": "bcefecc4f5a7637c.pdf",
+   "title": "Jwala panchang-2083",
+   "group": "2083",
+   "bytes": 30257688,
+   "sha1": "bcefecc4f5a7637c0bc13242d76b666eecea1c25"
+  },
+  {
+   "file": "819670f3fc11f4fd.pdf",
+   "title": "Kashyap Panchanga 2083",
+   "group": "2083",
+   "bytes": 3253161,
+   "sha1": "819670f3fc11f4fdd2ef62a1034e67aa5542f552"
+  },
+  {
+   "file": "9cbd4338eca243ff.pdf",
+   "title": "Naranath Panchanga 2083",
+   "group": "2083",
+   "bytes": 15241889,
+   "sha1": "9cbd4338eca243ff958555d03f8a4ce9daa70653"
+  },
+  {
+   "file": "3bad0966044bdd7d.pdf",
+   "title": "Surya Panchanga 2083",
+   "group": "2083",
+   "bytes": 75361390,
+   "sha1": "3bad0966044bdd7d299cb3e554e8c80cf5bf3505"
+  }
+ ]
+}
