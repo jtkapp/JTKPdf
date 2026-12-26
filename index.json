@@ -41,6 +41,14 @@
    "release": "books"
   },
   {
+   "file": "96af774b06637492.pdf",
+   "title": "कर्नकाण्ड कक्षा-१०",
+   "group": "",
+   "bytes": 1050990,
+   "sha1": "96af774b066374928e1f2665c5b4f9a569bcf535",
+   "release": "books"
+  },
+  {
    "file": "3f288eda474511f2.pdf",
    "title": "कालसर्प योग शान्ति",
    "group": "",
@@ -455,18 +463,18 @@
    "sha1": "c9857484de1a35a9962a6ebee72683505272e751"
   },
   {
-   "file": "588219e0ebc112ab.pdf",
-   "title": "पूजा पाठ पद्धति",
-   "group": "New Data for app",
-   "bytes": 6055410,
-   "sha1": "588219e0ebc112ab684b4f3f2d876426e7022087"
-  },
-  {
    "file": "6b0e1fa5cceba5e4.pdf",
    "title": "पुर्णिमा व्रत पूजा",
    "group": "New Data for app",
    "bytes": 105977,
    "sha1": "6b0e1fa5cceba5e4c18ccaa49fc543e7dbe3dc14"
+  },
+  {
+   "file": "588219e0ebc112ab.pdf",
+   "title": "पूजा पाठ पद्धति",
+   "group": "New Data for app",
+   "bytes": 6055410,
+   "sha1": "588219e0ebc112ab684b4f3f2d876426e7022087"
   },
   {
    "file": "1e89f5711fd403e5.pdf",
